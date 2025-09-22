@@ -1,0 +1,16 @@
+{
+  "name": "online-learning-platform",
+  "version": "1.0.0",
+  "description": "Fullstack Online Learning Platform",
+  "main": "index.js",
+  "scripts": {
+    "server": "cd server && node index.js",
+    "client": "cd client_new && npm start",
+    "start": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
